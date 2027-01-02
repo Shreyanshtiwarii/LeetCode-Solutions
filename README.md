@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Shreyanshtiwarii/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
 | [0242-valid-anagram](https://github.com/Shreyanshtiwarii/LeetCode-Solutions/tree/master/0242-valid-anagram) |
 | [0709-to-lower-case](https://github.com/Shreyanshtiwarii/LeetCode-Solutions/tree/master/0709-to-lower-case) |
+| [0844-backspace-string-compare](https://github.com/Shreyanshtiwarii/LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 ## Sorting
 |  |
 | ------- |
@@ -59,6 +60,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/Shreyanshtiwarii/LeetCode-Solutions/tree/master/0054-spiral-matrix) |
+| [0844-backspace-string-compare](https://github.com/Shreyanshtiwarii/LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shreyanshtiwarii/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2169-count-operations-to-obtain-zero](https://github.com/Shreyanshtiwarii/LeetCode-Solutions/tree/master/2169-count-operations-to-obtain-zero) |
 ## Math
@@ -95,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Shreyanshtiwarii/LeetCode-Solutions/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0027-remove-element](https://github.com/Shreyanshtiwarii/LeetCode-Solutions/tree/master/0027-remove-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/Shreyanshtiwarii/LeetCode-Solutions/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0844-backspace-string-compare](https://github.com/Shreyanshtiwarii/LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 | [0977-squares-of-a-sorted-array](https://github.com/Shreyanshtiwarii/LeetCode-Solutions/tree/master/0977-squares-of-a-sorted-array) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/Shreyanshtiwarii/LeetCode-Solutions/tree/master/2149-rearrange-array-elements-by-sign) |
 ## Bit Manipulation
@@ -106,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/Shreyanshtiwarii/LeetCode-Solutions/tree/master/0020-valid-parentheses) |
+| [0844-backspace-string-compare](https://github.com/Shreyanshtiwarii/LeetCode-Solutions/tree/master/0844-backspace-string-compare) |
 ## Linked List
 |  |
 | ------- |
